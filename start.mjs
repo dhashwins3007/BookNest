@@ -12,3 +12,4 @@ for (const c of children)
 process.on("SIGINT", () => {
   for (const c of children) c.kill();
 });
+
