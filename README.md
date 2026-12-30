@@ -13,7 +13,8 @@ npm install
 npm start
 ```
 
-Open the Local URL printed in the terminal. Keep the terminal open. Ctrl+C stops the frontend and backend. The app starts at Login/Register. Register your account, or use the lab account **LIB101 / Library@123**. This password is documented here for faculty testing; it is not displayed on the login screen.
+Open the Local URL printed in the terminal. Keep the 
+terminal open. Ctrl+C stops the frontend and backend. The app starts at Login/Register. Register your account, or use the lab account **LIB101 / Library@123**. This password is documented here for faculty testing; it is not displayed on the login screen.
 
 `START-WINDOWS.bat` is an alternative after Node is installed. If PowerShell blocks npm.ps1, use Command Prompt as the VS Code terminal.
 
